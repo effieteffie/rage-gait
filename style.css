@@ -436,6 +436,7 @@ body:not(.intro-on) #intro-spacer {
 }
 
 .site-footer {
+    display: none;
     position: fixed;
     right: var(--gap);
     bottom: 6px;
