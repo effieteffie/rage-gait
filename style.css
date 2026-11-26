@@ -313,12 +313,14 @@ body:not(.intro-on) #intro-spacer {
 }
 
 .article blockquote {
-    margin: 0 0 1em 0;
+    margin: 0 0 1em 2.5em;
     padding-left: 1em;
     border-left: 2px solid var(--black);
+    font-size: 17px;
 }
 .article blockquote p {
     margin-bottom: 0;
+    text-indent: 0;
 }
 
 .works-cited {
