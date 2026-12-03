@@ -447,6 +447,9 @@ body:not(.intro-on) #intro-spacer {
     z-index: 20;
     pointer-events: none;
 }
+.site-footer.home-credit {
+    display: block;
+}
 
 @media (hover: none) {
     .site-footer {
